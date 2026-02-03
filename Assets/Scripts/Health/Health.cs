@@ -101,6 +101,7 @@ public class Health : MonoBehaviour
     [SerializeField] private float iFramesDuration;
     [SerializeField] private int numberOfFlashes;
     private SpriteRenderer spriteRend;
+    private Coroutine invulnerabilityCoroutine;
 
     [Header("Components")]
     [SerializeField] private Behaviour[] components;
@@ -113,7 +114,7 @@ public class Health : MonoBehaviour
         spriteRend = GetComponent<SpriteRenderer>();
     }
 
-    public void TakeDamage(float _damage)
+    /*public void TakeDamage(float _damage)
     {
         if (invulnerable || dead) return;
         
@@ -124,6 +125,33 @@ public class Health : MonoBehaviour
             if (anim != null)
                 anim.SetTrigger("Hurt");
             StartCoroutine(Invunerability());
+        }
+        else
+        {
+            Die();
+        }
+    }
+    */
+     // ADD THIS at top with other variables! 
+
+    public void TakeDamage(float _damage)
+    {
+        if (invulnerable || dead) return;
+
+        currentHealth = Mathf.Clamp(currentHealth - _damage, 0, startingHealth);
+
+        if (currentHealth > 0)
+        {
+            if (anim != null)
+                anim.SetTrigger("Hurt");
+
+            // Stop old coroutine if running! 🔥
+            if (invulnerabilityCoroutine != null)
+            {
+                StopCoroutine(invulnerabilityCoroutine);
+            }
+
+            invulnerabilityCoroutine = StartCoroutine(Invunerability());
         }
         else
         {
@@ -148,30 +176,36 @@ public class Health : MonoBehaviour
         if (dead) return;
         
         dead = true;
-
+    
         if (anim != null)
             anim.SetTrigger("Death");
-
+    
         // Disable all components
         foreach (Behaviour component in components)
         {
             if (component != null)
                 component.enabled = false;
         }
-
-        // Disable collider
-        Collider2D col = GetComponent<Collider2D>();
-        if (col != null)
-            col.enabled = false;
-
+    
         // Check if this is player or enemy
         if (GetComponent<PlayerMovement>() != null)
         {
-            // This is the player - don't destroy
+            // This is the PLAYER - keep collider ON, freeze the body! 🎯
+            Rigidbody2D rb = GetComponent<Rigidbody2D>();
+            if (rb != null)
+            {
+                rb.velocity = Vector2.zero; // Stop moving
+                rb.gravityScale = 0; // Turn off gravity
+                rb.bodyType = RigidbodyType2D.Static; // Make it static (won't fall)
+            }
         }
         else
         {
-            // This is an enemy - destroy after 2 seconds
+            // This is an ENEMY - disable collider and destroy
+            Collider2D col = GetComponent<Collider2D>();
+            if (col != null)
+                col.enabled = false;
+                
             Destroy(gameObject, 2f);
         }
     }
@@ -204,4 +238,7 @@ public class Health : MonoBehaviour
         Physics2D.IgnoreLayerCollision(8, 9, false);
         invulnerable = false;
     }
+
+
+
 }

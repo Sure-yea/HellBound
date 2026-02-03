@@ -8,8 +8,10 @@ public class PlayerMeleeAttack : MonoBehaviour
     [SerializeField] private Transform attackPoint; // Create an empty GameObject as child of player
     [SerializeField] private LayerMask enemyLayer;
     [SerializeField] private KeyCode attackKey = KeyCode.K;
+    [SerializeField] private float attackCooldown = 0.62f; 
     
     private Animator anim;
+    private float cooldownTimer = 0f;
     
     void Start()
     {
@@ -18,9 +20,12 @@ public class PlayerMeleeAttack : MonoBehaviour
     
     void Update()
     {
-        if (Input.GetKeyDown(attackKey))
+        cooldownTimer -= Time.deltaTime; 
+        
+        if (Input.GetKeyDown(attackKey) && cooldownTimer <= 0f) 
         {
             Attack();
+            cooldownTimer = attackCooldown; 
         }
     }
     

@@ -48,6 +48,12 @@ public class PlayerMovement : MonoBehaviour
     
     private void Update()
     {
+        if (!enabled)
+    {
+        Debug.LogError("PlayerMovement is DISABLED!");
+    }
+    
+    
         //setting up basic variables
         horizontalInput = Input.GetAxis("Horizontal");
         float VerticalInput= Input.GetAxis("Vertical");
@@ -61,7 +67,7 @@ public class PlayerMovement : MonoBehaviour
         
 
         //kab and konsi Animation
-        //run=2, combat=1, idle=0, 
+        //run=2, combat=1, idle=0, x
         if(isGrounded())
         {
             if (horizontalInput == 0f)
@@ -189,9 +195,22 @@ public class PlayerMovement : MonoBehaviour
 
 
 
+    
+
+
+
+
+
     public bool canAttack()
     {
         //return horizontalInput == 0 && isGrounded() && !onWall();
         return !onWall();
     }
+    
+    // NEW METHOD! ⭐
+    public bool IsDashing()
+    {
+        return isDashing;
+    }
+
 }
