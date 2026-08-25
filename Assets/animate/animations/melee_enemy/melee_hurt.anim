@@ -75,4 +75,11 @@ AnimationClip:
   m_EulerEditorCurves: []
   m_HasGenericRootTransform: 0
   m_HasMotionFloatCurves: 0
-  m_Events: []
+  m_Events:
+  - time: 0.06666667
+    functionName: ApplyKnockback
+    data: 
+    objectReferenceParameter: {fileID: 2416932006231050155, guid: 539662cdcaf772f469e5e27a46e46732, type: 3}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0

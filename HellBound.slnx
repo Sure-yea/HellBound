@@ -1,0 +1,6 @@
+﻿<Solution>
+  <Project Path="2DHandPainted.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="2DHandPaintedEditor.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+</Solution>

@@ -32,7 +32,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0.09, y: 0.91, z: 1994.7545}
-  m_LocalScale: {x: -2.26, y: 2.25, z: 2.25}
+  m_LocalScale: {x: -2.26, y: 2.25, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 32346276810719791}
@@ -123,9 +123,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   startingHealth: 100
-  iFramesDuration: 2
-  numberOfFlashes: 2
-  components: []
+  iFramesDuration: 1
+  numberOfFlashes: 0
+  components:
+  - {fileID: 7324037321915655323}
+  - {fileID: 1756873025330083534}
+  - {fileID: 2478233726839664764}
 --- !u!114 &7324037321915655323
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -189,7 +192,7 @@ BoxCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_UsedByComposite: 0
   m_Offset: {x: 0, y: 0}
@@ -230,7 +233,7 @@ Transform:
   m_GameObject: {fileID: 2997226534596914113}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3.45, y: 0.51, z: 0}
+  m_LocalPosition: {x: -6, y: 0.86, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -261,7 +264,7 @@ Transform:
   m_GameObject: {fileID: 3690092479826536971}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 4.08, y: 0.69, z: 0}
+  m_LocalPosition: {x: 4.39, y: 0.97, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -294,7 +297,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 22.21, y: -10.72, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4269437788539811912}
@@ -317,6 +320,6 @@ MonoBehaviour:
   leftEdge: {fileID: 4269437788539811912}
   rightEdge: {fileID: 226625274378142568}
   enemy: {fileID: 4241340425615582357}
-  speed: 5
+  speed: 1.3
   idleDuration: 1
   anim: {fileID: 451943841776290422}

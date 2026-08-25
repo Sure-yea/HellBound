@@ -34,7 +34,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -43,12 +43,12 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -95,7 +95,343 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
-    sprites: []
+    sprites:
+    - serializedVersion: 2
+      name: churches-field-spritesheet-improved-background_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 785
+        width: 276
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aad86f05de428c545ab6b1cbdae7ecfb
+      internalID: 1386362179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: churches-field-spritesheet-improved-background_1
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 742
+        width: 553
+        height: 276
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7a0230a0faf2e742a4de66175be1253
+      internalID: 1713082518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: churches-field-spritesheet-improved-background_2
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 908
+        width: 142
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32b49866892b75f44a2174f0d9d7d638
+      internalID: 544508694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: churches-field-spritesheet-improved-background_3
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 797
+        width: 128
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b074f6dd11ddfab43a655cbc0c719d1b
+      internalID: 1865565601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: churches-field-spritesheet-improved-background_4
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 574
+        width: 250
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c08881f5e18a174d9311783d4b59069
+      internalID: 1338398520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: churches-field-spritesheet-improved-background_5
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 622
+        width: 174
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d31552c5b2a8b5408dbe183051248b8
+      internalID: -915141371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: churches-field-spritesheet-improved-background_6
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 629
+        width: 77
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8241674b2b3560b4a95e4525c7d7eda1
+      internalID: -1491246412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: churches-field-spritesheet-improved-background_7
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 501
+        width: 274
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b78aa6f5ab9402e40b20abaf158856dc
+      internalID: -63053972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: churches-field-spritesheet-improved-background_8
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 667
+        width: 129
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbfba9f7c97b1a54d9924613b72923c7
+      internalID: 1530924841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: churches-field-spritesheet-improved-background_9
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 624
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c0dc4c82b426904190998bd39cf00eb
+      internalID: 1475990365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: churches-field-spritesheet-improved-background_10
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 623
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a757374f4cf125f4589e051ee156d1ae
+      internalID: -1123542751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: churches-field-spritesheet-improved-background_11
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 624
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff45276701240a64eaabbc9161b3d647
+      internalID: 1217326211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: churches-field-spritesheet-improved-background_12
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 624
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28f874882d552a641b946797e9fb53bd
+      internalID: 2044690523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: churches-field-spritesheet-improved-background_13
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 478
+        width: 294
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81759a00faa12a447809867a364d47b5
+      internalID: -684129569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: churches-field-spritesheet-improved-background_14
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 591
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c63521b6e62756e44b430d6586b93daf
+      internalID: 2070905774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: churches-field-spritesheet-improved-background_15
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 5
+        width: 1016
+        height: 442
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1835df2f4d549ea4797997b7b46b41ff
+      internalID: -1588733279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     physicsShape: []
     bones: []
@@ -106,7 +442,23 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      churches-field-spritesheet-improved-background_0: 1386362179
+      churches-field-spritesheet-improved-background_1: 1713082518
+      churches-field-spritesheet-improved-background_10: -1123542751
+      churches-field-spritesheet-improved-background_11: 1217326211
+      churches-field-spritesheet-improved-background_12: 2044690523
+      churches-field-spritesheet-improved-background_13: -684129569
+      churches-field-spritesheet-improved-background_14: 2070905774
+      churches-field-spritesheet-improved-background_15: -1588733279
+      churches-field-spritesheet-improved-background_2: 544508694
+      churches-field-spritesheet-improved-background_3: 1865565601
+      churches-field-spritesheet-improved-background_4: 1338398520
+      churches-field-spritesheet-improved-background_5: -915141371
+      churches-field-spritesheet-improved-background_6: -1491246412
+      churches-field-spritesheet-improved-background_7: -63053972
+      churches-field-spritesheet-improved-background_8: 1530924841
+      churches-field-spritesheet-improved-background_9: 1475990365
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

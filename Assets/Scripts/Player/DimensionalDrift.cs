@@ -1,3 +1,4 @@
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -10,15 +11,17 @@ public class DimensionalDrift : MonoBehaviour
     [SerializeField] private float driftCooldown = 10f;
     
     [Header("Visual Effects")]
-    [SerializeField] private float darkenAmount = 0.3f; // How much darker (0-1)
+    [SerializeField] private float darkenAmount = 0.3f;
     [SerializeField] private SpriteRenderer characterSprite;
+    //[SerializeField] private VignetteEffect vignetteEffect;
     
     [Header("Health Drain")]
     [SerializeField] private float healthDrainPerSecond = 5f;
-    [SerializeField] private Health playerHealth; // Reference to your health script
+    [SerializeField] private Health playerHealth;
     
     [Header("Platform Management")]
-    [SerializeField] private GameObject[] dimensionalPlatforms; // Platforms visible only in drift
+    [SerializeField] private GameObject[] dimensionalPlatforms; // Visible only in drift (underworld)
+    [SerializeField] private GameObject[] overworldObjects; // Visible only in overworld! ⭐
     
     [Header("Enemy Spawning")]
     [SerializeField] private GameObject[] enemyPrefabs;
@@ -57,6 +60,9 @@ public class DimensionalDrift : MonoBehaviour
         // Ensure dimensional platforms are hidden at start
         SetPlatformsActive(false);
         
+        // Ensure overworld objects are visible at start! ⭐
+        SetOverworldObjectsActive(true);
+        
         // Get audio source if not assigned
         if (audioSource == null)
         {
@@ -75,6 +81,7 @@ public class DimensionalDrift : MonoBehaviour
     
     void StartDrift()
     {
+        AudioSource.PlayClipAtPoint(driftStartSound, transform.position);
         if (driftCoroutine != null)
         {
             StopCoroutine(driftCoroutine);
@@ -97,8 +104,17 @@ public class DimensionalDrift : MonoBehaviour
         // Visual transition to darker color
         StartCoroutine(TransitionColor(originalColor, driftColor, 0.5f));
         
-        // Show dimensional platforms
+        // Show dimensional platforms (underworld)
         SetPlatformsActive(true);
+        
+        // Hide overworld objects! 👻
+        SetOverworldObjectsActive(false);
+        
+        // Show vignette
+        // if (vignetteEffect != null)
+        // {
+            // vignetteEffect.ShowVignette();
+        // }
         
         // Start spawning enemies
         enemySpawnCoroutine = StartCoroutine(SpawnEnemiesRoutine());
@@ -122,6 +138,7 @@ public class DimensionalDrift : MonoBehaviour
     
     void EndDrift()
     {
+        AudioSource.PlayClipAtPoint(driftEndSound, transform.position);
         isDrifting = false;
         
         // Stop enemy spawning
@@ -142,7 +159,16 @@ public class DimensionalDrift : MonoBehaviour
         // Hide dimensional platforms
         SetPlatformsActive(false);
         
-        // Clean up spawned enemies (optional - you can keep them alive)
+        // Show overworld objects again! 🌍
+        SetOverworldObjectsActive(true);
+        
+        // Hide vignette
+        // if (vignetteEffect != null)
+        // {
+            // vignetteEffect.HideVignette();
+        // }
+        
+        // Clean up spawned enemies
         CleanupEnemies();
         
         // Start cooldown
@@ -175,6 +201,18 @@ public class DimensionalDrift : MonoBehaviour
         }
     }
     
+    // NEW METHOD! ⭐
+    void SetOverworldObjectsActive(bool active)
+    {
+        foreach (GameObject obj in overworldObjects)
+        {
+            if (obj != null)
+            {
+                obj.SetActive(active);
+            }
+        }
+    }
+    
     IEnumerator SpawnEnemiesRoutine()
     {
         int enemiesSpawned = 0;
@@ -187,42 +225,28 @@ public class DimensionalDrift : MonoBehaviour
         }
     }
     
-    /*void SpawnEnemy()
+    void SpawnEnemy()
     {
-        if (enemyPrefabs.Length == 0 || spawnPoints.Length == 0) return;
+        if (enemyPrefabs.Length == 0 || spawnPoints.Length == 0)
+        {
+            Debug.LogError("❌ No enemy prefabs or spawn points assigned!");
+            return;
+        }
         
-        // Random enemy and spawn point
         GameObject enemyPrefab = enemyPrefabs[Random.Range(0, enemyPrefabs.Length)];
         Transform spawnPoint = spawnPoints[Random.Range(0, spawnPoints.Length)];
         
-        GameObject enemy = Instantiate(enemyPrefab, spawnPoint.position, Quaternion.identity);
+        Vector3 spawnPosition = new Vector3(
+            spawnPoint.position.x, 
+            spawnPoint.position.y, 
+            0f
+        );
+        
+        GameObject enemy = Instantiate(enemyPrefab, spawnPosition, Quaternion.identity);
         spawnedEnemies.Add(enemy);
-    }*/
-
-    void SpawnEnemy()
-{
-    if (enemyPrefabs.Length == 0 || spawnPoints.Length == 0)
-    {
-        Debug.LogError("❌ No enemy prefabs or spawn points assigned!");
-        return;
+        
+        Debug.Log("✅ Enemy spawned at: " + spawnPosition);
     }
-    
-    // Random enemy and spawn point
-    GameObject enemyPrefab = enemyPrefabs[Random.Range(0, enemyPrefabs.Length)];
-    Transform spawnPoint = spawnPoints[Random.Range(0, spawnPoints.Length)];
-    
-    // Spawn with correct Z position (same as player)
-    Vector3 spawnPosition = new Vector3(
-        spawnPoint.position.x, 
-        spawnPoint.position.y, 
-        0f  // Set Z to 0 so enemy is visible in camera
-    );
-    
-    GameObject enemy = Instantiate(enemyPrefab, spawnPosition, Quaternion.identity);
-    spawnedEnemies.Add(enemy);
-    
-    Debug.Log("✅ Enemy spawned at: " + spawnPosition);
-}
     
     void CleanupEnemies()
     {
@@ -247,6 +271,6 @@ public class DimensionalDrift : MonoBehaviour
     public bool CanDrift() => canDrift;
     public float GetCooldownRemaining()
     {
-        return canDrift ? 0f : driftCooldown; // You can make this more precise if needed
+        return canDrift ? 0f : driftCooldown;
     }
 }

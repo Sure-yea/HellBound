@@ -1,0 +1,1434 @@
+fileFormatVersion: 2
+guid: 3a2d89d7a398bc54985c23e58a765374
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pine II - 60F_0
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1859
+        width: 68
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4ae349c95f08ca48a93fe053d0b30b7
+      internalID: 505122264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_1
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 1859
+        width: 68
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a16075c8c4c35594086fcac2a3df357e
+      internalID: -235689356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_2
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 1859
+        width: 68
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9489dbb1dd9c9cd44a0d6dbbd826b9ad
+      internalID: -1440665359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_3
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1859
+        width: 68
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 691f15ea3184da84e9b19e944eac6644
+      internalID: -1874090065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_4
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1859
+        width: 68
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a15a7df02e047a4b9791a089fe8aed9
+      internalID: -127627315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_5
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 1859
+        width: 68
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09b3fb7695ed76d45a9eede3e23a9795
+      internalID: 634532670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_6
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 1859
+        width: 68
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb23d0ca19c52444cad496d622491385
+      internalID: -332381197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_7
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 1859
+        width: 68
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b27c3ab8274008448a65e8e99c0aae10
+      internalID: -234200172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_8
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1603
+        width: 68
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bf0a756f2318cd479db80c3ebe2e721
+      internalID: -483705945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_9
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 1603
+        width: 68
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a519fcb0e8fa6cb45afb22d89728e516
+      internalID: -481927476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_10
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 1603
+        width: 68
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5679989697fefbf468a35dbdf5295aeb
+      internalID: -791696071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_11
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1603
+        width: 68
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51febca8cb5b940418c88c68887ca6a2
+      internalID: 365344032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_12
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1603
+        width: 68
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53a03854aa09a0649b456749827367d0
+      internalID: -1036131450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_13
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 1603
+        width: 68
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92d3f71e05f090e41a36eee32c1f03cb
+      internalID: -1834789534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_14
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 1603
+        width: 68
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4d649c3e9ccd674b8a0f779f15f3fe6
+      internalID: 896523128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_15
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 1603
+        width: 68
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90dc4a18856dafd4f8eab877540f8f1b
+      internalID: -1973502645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_16
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1347
+        width: 68
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94fdbe4a71496e145988448d34691b71
+      internalID: -1756188000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_17
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 1347
+        width: 68
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be2161b6e8d8fc14ca7eccd0679cd2e0
+      internalID: -1943922245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_18
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 1347
+        width: 68
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1724b4024641c744b985bd1989f6f737
+      internalID: 1661467550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_19
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1347
+        width: 68
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a136c44b264579a49a97fe961db4b7ff
+      internalID: 389991252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_20
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1347
+        width: 68
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 748cd96750a3cbb4c9f6b2bf8cee1472
+      internalID: -2026797158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_21
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 1347
+        width: 68
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0aab5430c8fcc0c4d86c1a265b983ed2
+      internalID: -1984783032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_22
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 1347
+        width: 68
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 936a2477b87320b42888ee6c453a58f3
+      internalID: 518648016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_23
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 1347
+        width: 68
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 616f88197a3455648939678846f685de
+      internalID: -1488088899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_24
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1091
+        width: 68
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01e45a5cdd0551f499ca77dfff46f5fb
+      internalID: -1990170097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_25
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 1091
+        width: 68
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fc910b8dc4790d49ab6c8a4a467ff53
+      internalID: -539764358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_26
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 1091
+        width: 68
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19c198069758c8843bccb290e5ebcc79
+      internalID: 69527397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_27
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1091
+        width: 68
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7d99e9c29847d54b89baa99eb5b9faa
+      internalID: 457755735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_28
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1091
+        width: 68
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e50f480895bcbec40a50ef1bd515e340
+      internalID: -32933558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_29
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 1091
+        width: 68
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27eb1da6c25966d42bc1fabcdff3c91e
+      internalID: 2017962385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_30
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 1091
+        width: 68
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab1db309012f34f4cb73b48656af74c2
+      internalID: -416264213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_31
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 1091
+        width: 68
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77aac02240139af41a18721be748265e
+      internalID: -1641905020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_32
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 835
+        width: 68
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ada3bb4e45114e54e864810511b1cba9
+      internalID: -1091263471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_33
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 835
+        width: 69
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a0cdbcd05368b744bea84243863d88c
+      internalID: 1223565020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_34
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 835
+        width: 69
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db2fc27c28f4f7847a68b3dbefb0fefc
+      internalID: 268080486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_35
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 835
+        width: 69
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3027c009546218f45945aba30d3d1f8f
+      internalID: -846467213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_36
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 835
+        width: 69
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3ed91d65fa84b44983be7bc7147e4bf
+      internalID: 810101419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_37
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 835
+        width: 70
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5bcf50b944be5c44a4c470c99578a98
+      internalID: -2107674664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_38
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 835
+        width: 71
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21359147b40e56f40b883c1ab03af0fb
+      internalID: -959080206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_39
+      rect:
+        serializedVersion: 2
+        x: 1886
+        y: 835
+        width: 71
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d34ccb9baf5a9a4281179702ef6e48b
+      internalID: -1735056479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_40
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 579
+        width: 71
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60b437ba7ebf0eb49af6c67459f779ba
+      internalID: -819256807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_41
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 579
+        width: 71
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23dac8190e8961244b156ffe38983ae0
+      internalID: -772287651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_42
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 579
+        width: 71
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95a681fe2cb9f4c4b82ac3ac10be56b1
+      internalID: 405600977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_43
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 579
+        width: 71
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89960a33f2dcaaf42b110797c9c9032a
+      internalID: -270099495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_44
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 579
+        width: 71
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc4cc36451f0cea4e8a88d43a93e0013
+      internalID: -279443766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_45
+      rect:
+        serializedVersion: 2
+        x: 1374
+        y: 579
+        width: 71
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efe1c99637a8bce45b1dd0e68ac69ca5
+      internalID: -989376516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_46
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 579
+        width: 71
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1306db0a82658ea43a71cb2ae4dd3107
+      internalID: 701023748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_47
+      rect:
+        serializedVersion: 2
+        x: 1886
+        y: 579
+        width: 71
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 305339615e141fa4b9a3593dc2af68ff
+      internalID: -2123030175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_48
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 323
+        width: 71
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c620640069e29c46b2ecc22891c8d08
+      internalID: -1641990906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_49
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 323
+        width: 71
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9550fc08c99971d48b7245c8474df78d
+      internalID: -2118144979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_50
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 323
+        width: 71
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1238a391e2a5f54d8bfa92bbb77a8e7
+      internalID: -1523731190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_51
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 323
+        width: 71
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10f7bc7bc4d067647af7ed6c0a02fefe
+      internalID: 1486056770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_52
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 323
+        width: 71
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 167ede538a970634091856942719cfa1
+      internalID: 1935893295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_53
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 323
+        width: 70
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b4e2080fe32b154d84a5bbf99aeebb8
+      internalID: 806244054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_54
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 323
+        width: 70
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e29bdab04ab0284479dba55809cf4d3d
+      internalID: 1252533545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_55
+      rect:
+        serializedVersion: 2
+        x: 1887
+        y: 323
+        width: 69
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4a8292913415f54b9dd945127b5f3b4
+      internalID: -355375243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_56
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 67
+        width: 69
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2b2416847b8cab4094bf9260ad5f30e
+      internalID: -2134881821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_57
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 67
+        width: 69
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1465ee9e70b263343aa187f88c65f153
+      internalID: -1112885723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_58
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 67
+        width: 68
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e3696dbe7ccb374e9c6dfb9c7536c3a
+      internalID: -20122731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pine II - 60F_59
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 67
+        width: 68
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f932d6f77c59504da00f67913869b1d
+      internalID: 270204565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Pine II - 60F_0: 505122264
+      Pine II - 60F_1: -235689356
+      Pine II - 60F_10: -791696071
+      Pine II - 60F_11: 365344032
+      Pine II - 60F_12: -1036131450
+      Pine II - 60F_13: -1834789534
+      Pine II - 60F_14: 896523128
+      Pine II - 60F_15: -1973502645
+      Pine II - 60F_16: -1756188000
+      Pine II - 60F_17: -1943922245
+      Pine II - 60F_18: 1661467550
+      Pine II - 60F_19: 389991252
+      Pine II - 60F_2: -1440665359
+      Pine II - 60F_20: -2026797158
+      Pine II - 60F_21: -1984783032
+      Pine II - 60F_22: 518648016
+      Pine II - 60F_23: -1488088899
+      Pine II - 60F_24: -1990170097
+      Pine II - 60F_25: -539764358
+      Pine II - 60F_26: 69527397
+      Pine II - 60F_27: 457755735
+      Pine II - 60F_28: -32933558
+      Pine II - 60F_29: 2017962385
+      Pine II - 60F_3: -1874090065
+      Pine II - 60F_30: -416264213
+      Pine II - 60F_31: -1641905020
+      Pine II - 60F_32: -1091263471
+      Pine II - 60F_33: 1223565020
+      Pine II - 60F_34: 268080486
+      Pine II - 60F_35: -846467213
+      Pine II - 60F_36: 810101419
+      Pine II - 60F_37: -2107674664
+      Pine II - 60F_38: -959080206
+      Pine II - 60F_39: -1735056479
+      Pine II - 60F_4: -127627315
+      Pine II - 60F_40: -819256807
+      Pine II - 60F_41: -772287651
+      Pine II - 60F_42: 405600977
+      Pine II - 60F_43: -270099495
+      Pine II - 60F_44: -279443766
+      Pine II - 60F_45: -989376516
+      Pine II - 60F_46: 701023748
+      Pine II - 60F_47: -2123030175
+      Pine II - 60F_48: -1641990906
+      Pine II - 60F_49: -2118144979
+      Pine II - 60F_5: 634532670
+      Pine II - 60F_50: -1523731190
+      Pine II - 60F_51: 1486056770
+      Pine II - 60F_52: 1935893295
+      Pine II - 60F_53: 806244054
+      Pine II - 60F_54: 1252533545
+      Pine II - 60F_55: -355375243
+      Pine II - 60F_56: -2134881821
+      Pine II - 60F_57: -1112885723
+      Pine II - 60F_58: -20122731
+      Pine II - 60F_59: 270204565
+      Pine II - 60F_6: -332381197
+      Pine II - 60F_7: -234200172
+      Pine II - 60F_8: -483705945
+      Pine II - 60F_9: -481927476
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
