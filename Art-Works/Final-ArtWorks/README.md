@@ -1,8 +1,7 @@
-
 # ⚔️ Final Artworks
 
 <p align="center">
-  <i>"Every character has a story. Every design leaves a mark."</i>
+  "Every Design has a story. Every Character leaves a mark."
 </p>
 
 A collection of original character illustrations created for **HellBound**, showcasing my work in character design, traditional illustration, linework and visual development.
@@ -14,13 +13,13 @@ A collection of original character illustrations created for **HellBound**, show
 Original character designs brought to life through detailed illustrations and distinctive visual identities.
 
 <p align="center">
-  <img src="character-01.png" width="48%" alt="Character Design 01" />
-  <img src="character-02.png" width="48%" alt="Character Design 02" />
+  <img src="Marcelina-v3.png" width="48%" alt="Marcelina" />
+  <img src="The-Corrupted-One-V2.png" width="48%" alt="The Corrupted One - Version 2" />
 </p>
 
 <p align="center">
-  <img src="marcelena.png" width="48%" alt="Marcelena - The Butcher" />
-  <img src="character-04.png" width="48%" alt="Character Design 04" />
+  <img src="The-Corrupted-One.jpg" width="48%" alt="The Corrupted One" />
+  <img src="The-Entitty.png" width="48%" alt="The Entity" />
 </p>
 
 ---
@@ -37,5 +36,5 @@ Original character designs brought to life through detailed illustrations and di
 <p align="center">
   <b>HELLBOUND</b>
   <br/>
-  <i>A world shaped by darkness, brought to life through art.</i>
+  <i>This World Shall remember the names burning through the sea of endless Darkness.</i>
 </p>
